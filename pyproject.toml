@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "python-data-viz-notebook"
-version = "0.2.6"
+version = "0.2.7"
 description = "Personal data viz notebooks"
 authors = ["me <me@example.com>"]
 license = "MIT"
